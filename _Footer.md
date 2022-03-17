@@ -1,0 +1,1 @@
+### Obrigado por visitar minha aplicação, se gostou, não se esqueça de apoiar deixando sua Star! 😉
