@@ -19,7 +19,8 @@ npm run start:dev
 {"id": "bf65986e-7946-456c-bc98-c7dedeca71f6"}
 ```
 
-Basta realizar a request que irá retornar sucesso!
+- Basta realizar a request que irá retornar sucesso!
+
 ![image](https://user-images.githubusercontent.com/47355769/158907570-e572dbfe-8c24-49ed-84d4-77599915ba77.png)
 
 
