@@ -1,4 +1,4 @@
-Após realizar os passos iniciais do ReadME(Configurando o ambiente/Getting started) podemos começar.
+Após realizar os passos iniciais do ReadME(Configurando o ambiente) podemos começar.
 
 Há duas maneiras de testar a aplicação:
 
